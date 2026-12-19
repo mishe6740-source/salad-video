@@ -1,0 +1,10 @@
+# comfyui-api model manifest: Wan 2.2 TI2V-5B (3 files, 18,144,966,705 bytes total)
+# Downloaded at container startup (before_start), not baked into the image.
+models:
+  before_start:
+    - url: https://huggingface.co/Comfy-Org/Wan-2.2/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors
+      local_path: /opt/ComfyUI/models/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors
+    - url: https://huggingface.co/Comfy-Org/Wan-2.2/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
+      local_path: /opt/ComfyUI/models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
+    - url: https://huggingface.co/Comfy-Org/Wan-2.2/resolve/main/split_files/vae/wan2.2_vae.safetensors
+      local_path: /opt/ComfyUI/models/vae/wan2.2_vae.safetensors
